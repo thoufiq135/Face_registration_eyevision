@@ -24,7 +24,7 @@ from app.config import (
     VALID_EXTS,
 )
 
-from app.registration import register_employee
+from app.face_registration import register_employee
 
 
 app = FastAPI(
