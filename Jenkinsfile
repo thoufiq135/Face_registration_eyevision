@@ -47,7 +47,7 @@ pipeline {
                     mkdir -p "$DEPLOY_DIR/app"
                     mkdir -p "$DEPLOY_DIR/storage"
 
-                    rsync -a --delete app/ "$DEPLOY_DIR/app/"
+                    cp -a app/. "$DEPLOY_DIR/app/"
 
                     cp Dockerfile "$DEPLOY_DIR/"
                     cp docker-compose.yml "$DEPLOY_DIR/"
