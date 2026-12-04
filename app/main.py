@@ -10,7 +10,7 @@ app = FastAPI(
 async def root():
     return {
         "success": True,
-        "message": "Face Registration Service is running"
+        "message": "Face Registration Service is running at port 8001"
     }
 
 @app.get("/health")
